@@ -1,0 +1,65 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>LoteX</title>
+  </head>
+  <body>
+  <h1 id="title">Entrevista de Emprego</h1>
+  <p id="description">Seja bem-vindo à entrevista da LoteX.<br>
+Agradecemos o seu interesse em fazer parte da nossa equipe. A LoteX é uma empresa comprometida com inovação, eficiência e crescimento contínuo, sempre valorizando talentos que buscam evoluir e fazer a diferença.<br>
+Este formulário tem como objetivo conhecer melhor seu perfil, suas habilidades e suas experiências. Pedimos que responda com atenção e sinceridade.<br>
+Boa sorte!<p>
+<form id="survey-form">
+Nome <input id="name" type="text" required placeholder="Pedro Henrique de Sousa Santana">
+Email <input id="email" type="email" required placeholder="pedro@gmail.com">
+Idade <input id="number" type="number" min="1" max="99" required placeholder="19">
+<br><br>
+<label id="name-label">Agora queremos conhecer melhor o seu perfil profissional.</label><br>
+<label id="email-label">Selecione abaixo a opção que melhor representa sua área de atuação ou momento de carreira.</label><br>
+<label id="number-label">Essa informação nos ajudará a direcionar melhor a avaliação do seu perfil dentro da LoteX.</label><br>
+<br>
+<select id="dropdown">
+<option>Estudante em formação</option>
+<option>Primeiro emprego</option>
+<option>Profissional Júnior</option>
+<option>Profissional Pleno</option>
+<option>Profissional Sênior</option>
+<option>Freelancer</option>
+<option>Em transição de carreira</option>
+<option>Empreendedor</option>
+<option>Estagiário</option>
+</select>
+<br><br>
+Como ficou sabendo da nossa empresa?<br><br>
+Redes sociais<input type="radio" value="rede_social" name="marketing">
+Indicação<input type="radio" value="indicacao"
+name="marketing">
+Site de vagas<input type="radio" value="site" name="marketing">
+Outro <input type="radio" value="outro" name="marketing">
+<br><br>
+Selecione abaixo os períodos em que você tem disponibilidade para atuar na LoteX.<br><br>
+
+<input type="checkbox" name="disponibilidade" value="manha"> Período da manhã<br>
+<input type="checkbox" name="disponibilidade" value="tarde"> Período da tarde<br>
+<input type="checkbox" name="disponibilidade" value="noite"> Período da noite<br>
+<input type="checkbox" name="disponibilidade" value="integral"> Horário Integral<br>
+<input type="checkbox" name="disponibilidade" value="meio"> Meio Periodo<br>
+<input type="checkbox" name="disponibilidade" value="fim_semana"> Fins de semana<br>
+<input type="checkbox" name="disponibilidade" value="inderteminado"> Horário Flexível<br><br>
+Tem algo a mais do seu currículo? Deixe abaixo!<br>
+<textarea placeholder="Digite aqui">
+</textarea><br>
+<input type="submit" id="submit" name="Submit">
+
+
+
+
+</form>
+  </body>
+</html>
+
+** end of index.html **
+
